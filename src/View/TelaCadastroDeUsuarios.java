@@ -156,7 +156,7 @@ public class TelaCadastroDeUsuarios extends JFrame {
 		JLabel lblCursoTxt = new JLabel("Curso:");
 		estilizarRotulo(lblCursoTxt);
 		contentPane.add(lblCursoTxt);
-		cbCurso = new JComboBox<>(new String[] { "Informática", "Química", "Têxtil", "Mecânica" });
+		cbCurso = new JComboBox<>(new String[] { "Informática", "Química", "Moda", "ADS" });
 		contentPane.add(cbCurso, "span 2, wrap");
 
 		// Fase
